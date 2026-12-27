@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: papoca3d-tk
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: TK_ADMIN_PASS
+        sync: false

@@ -1,0 +1,13 @@
+{
+  "name": "criador-tk-papoca3d-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Servidor do Papoca 3D do Criador TK: serve o jogo, conta entradas/downloads e mostra painel privado.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
